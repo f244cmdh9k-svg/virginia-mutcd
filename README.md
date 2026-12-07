@@ -84,3 +84,9 @@ For a Git clone, run `git pull --ff-only` inside the installed `virginia-mutcd` 
 - [Source locator](resources/source-locator.md)
 - [Glossary](references/glossary.md)
 - [Decision summary](references/cheatsheet.md)
+
+## License
+
+The original skill instructions and documentation in this repository are licensed under the [MIT License](LICENSE).
+
+Referenced standards, agency documents, and other third-party materials remain subject to their own terms and are not relicensed by this repository.
